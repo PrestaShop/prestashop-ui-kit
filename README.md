@@ -81,17 +81,6 @@ npm install && npm run watch
 
 If you keep both instances of NPM running, all your changes in the UI kit will be built automatically, as will your PrestaShop assets.
 
-### Updating the local icon font
-
-The local Material Symbols Outlined font uses the same settings as the Google Fonts import and the `use-material-icon` mixin. It includes the full set of icons. To regenerate it after updating `material-symbols`, install the development dependencies with `npm ci` and run the following commands in a Python virtual environment.
-
-```bash
-python -m pip install "fonttools[woff]"
-python -m fontTools.varLib.instancer node_modules/material-symbols/material-symbols-outlined.woff2 FILL=0 wght=300 GRAD=0 opsz=24 --update-name-table --no-recalc-timestamp -o fonts/material-symbols-outlined-300.woff2
-```
-
-Material Symbols Outlined is copyright 2024 Google LLC and licensed under the [Apache License 2.0](fonts/LICENSE-Material-Symbols.txt).
-
 ## About PrestaShop
 
 PrestaShop is a free and Open Source e-commerce web application written in PHP, committed to providing the best shopping cart experience for both merchants and customers. [Learn more about PrestaShop](https://www.prestashop-project.org)

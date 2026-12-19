@@ -57,7 +57,6 @@
     "file-loader": "^6.0.0",
     "jquery": "^3.5.0",
     "jquery-migrate": "^3.3.2",
-    "material-symbols": "^0.21.2",
     "mini-css-extract-plugin": "^2.6.1",
     "popper.js": "^1.14.1",
     "postcss-cssnext": "^3.1.1",

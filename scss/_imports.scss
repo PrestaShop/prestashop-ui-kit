@@ -1,7 +1,7 @@
 /* stylelint-disable */
 @use "~@fontsource/ibm-plex-sans/scss/mixins" as IBM;
 
-$material-symbols-font-path: '~material-symbols/';
+$material-symbols-font-path: '~prestakit/fonts/' !default;
 
 @mixin setFont() {
   @if $local-font {
@@ -29,8 +29,9 @@ $material-symbols-font-path: '~material-symbols/';
     @font-face {
       font-family: "Material Symbols Outlined";
       font-style: normal;
+      font-weight: 300;
       font-display: block;
-      src: url("#{$material-symbols-font-path}material-symbols-outlined.woff2") format("woff2");
+      src: url("#{$material-symbols-font-path}material-symbols-outlined-300.woff2") format("woff2");
     }
   } @else {
     // IBM Plex Sans
